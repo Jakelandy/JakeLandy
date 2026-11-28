@@ -36,13 +36,13 @@ I build automations with n8n, GPT, SQL, and Claude, and I’m learning full-stac
 * Find scans of every side of a release on MusicBrainz and the Cover Art Archive, or upload my own
 * No server, accounts or tracking: everything stays in the browser
 
-| Sleeve | Jewel case | Record |
-| :---: | :---: | :---: |
-| <img src="./screenshots/liner-notes-sleeve.png" alt="Liner Notes: a vinyl sleeve in 3D, tilted to show its spine" width="220"> | <img src="./screenshots/liner-notes-case.png" alt="Liner Notes: a CD jewel case opened, with the booklet in the lid and the disc on the tray" width="220"> | <img src="./screenshots/liner-notes-record.png" alt="Liner Notes: the inner sleeve and record pulled out, the record spinning while Spotify plays" width="220"> |
+| My shelf | Sleeve | Jewel case | Record |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/liner-notes-shelf.png" alt="Liner Notes shelf on my phone: Led Zeppelin IV, Turnstiles, The Stranger and Something/Anything?, each showing its back cover, liner note pages and disc, with Spotify playing" width="180"> | <img src="./screenshots/liner-notes-sleeve.png" alt="Liner Notes: a vinyl sleeve in 3D, tilted to show its spine" width="180"> | <img src="./screenshots/liner-notes-case.png" alt="Liner Notes: a CD jewel case opened, with the booklet in the lid and the disc on the tray" width="180"> | <img src="./screenshots/liner-notes-record.png" alt="Liner Notes: the inner sleeve and record pulled out, the record spinning while Spotify plays" width="180"> |
 
 <img src="./screenshots/liner-notes-desktop.png" alt="Liner Notes on a laptop: an open jewel case with the CD lifted off the tray" width="700">
 
-<sub>Screenshots show the built-in sample record, which has original artwork.</sub>
+<sub>The shelf is my own, following Spotify. The other screenshots show the app's built-in sample record, which has original artwork.</sub>
 
 **Built with:** JavaScript, HTML and CSS with no build step, CSS 3D transforms, IndexedDB, the Spotify Web API (PKCE sign-in), MusicBrainz and the Cover Art Archive, and GitHub Pages. Code: [Jakelandy/liner-notes](https://github.com/Jakelandy/liner-notes).
 

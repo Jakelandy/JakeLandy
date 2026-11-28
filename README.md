@@ -25,6 +25,27 @@ I build automations with n8n, GPT, SQL, and Claude, and I’m learning full-stac
 
 **Built with:** React Native, Expo (EAS builds and over-the-air updates), TypeScript, Express, PostgreSQL (Neon), Drizzle, React Query, Clerk, OpenAPI-generated clients, Render, and Cloudflare Workers.
 
+### 💿 Liner Notes: hold your records again
+
+[Liner Notes](https://jakelandy.github.io/liner-notes/) brings back what streaming lost: the back cover, the liner notes and the record itself. Every album is the whole object in 3D, not a thumbnail, and it follows whatever I'm playing on Spotify.
+
+* Turn a CD's jewel case or a record's sleeve over in 3D, open the lid, and pull out the inner sleeve
+* Read the liner notes like a booklet, with zoom and fit-to-width for small print
+* Slide the disc out and watch it spin while the music plays
+* Follow Spotify: whatever's playing, on any device, opens by itself, with scans from the edition that has its liner notes
+* Find scans of every side of a release on MusicBrainz and the Cover Art Archive, or upload my own
+* No server, accounts or tracking: everything stays in the browser
+
+| Sleeve | Jewel case | Record |
+| :---: | :---: | :---: |
+| <img src="./screenshots/liner-notes-sleeve.png" alt="Liner Notes: a vinyl sleeve in 3D, tilted to show its spine" width="220"> | <img src="./screenshots/liner-notes-case.png" alt="Liner Notes: a CD jewel case opened, with the booklet in the lid and the disc on the tray" width="220"> | <img src="./screenshots/liner-notes-record.png" alt="Liner Notes: the inner sleeve and record pulled out, the record spinning while Spotify plays" width="220"> |
+
+<img src="./screenshots/liner-notes-desktop.png" alt="Liner Notes on a laptop: an open jewel case with the CD lifted off the tray" width="700">
+
+<sub>Screenshots show the built-in sample record, which has original artwork.</sub>
+
+**Built with:** JavaScript, HTML and CSS with no build step, CSS 3D transforms, IndexedDB, the Spotify Web API (PKCE sign-in), MusicBrainz and the Cover Art Archive, and GitHub Pages. Code: [Jakelandy/liner-notes](https://github.com/Jakelandy/liner-notes).
+
 ### Background
 
 As Director of Funding Growth at StartEngine, I worked with more than 100 companies on capital raises that collectively brought in over $140 million. I also built financial models and more than 10 automations for reporting, investor analysis, and client workflows.

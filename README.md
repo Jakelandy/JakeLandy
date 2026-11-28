@@ -27,19 +27,20 @@ I build automations with n8n, GPT, SQL, and Claude, and I’m learning full-stac
 
 ### 💿 Liner Notes: hold your records again
 
-[Liner Notes](https://jakelandy.github.io/liner-notes/) brings back what streaming lost: the back cover, the booklet and the record itself. Every album is the whole object, not a thumbnail, and it follows whatever I'm playing on Spotify.
+[Liner Notes](https://jakelandy.github.io/liner-notes/) brings back what streaming lost: the back cover, the liner notes and the record itself. Every album is the whole object in 3D, not a thumbnail, and it follows whatever I'm playing on Spotify.
 
-* Turn the sleeve over in 3D to read the back cover
-* Page through the liner notes like a booklet, and zoom into any scan at full resolution
-* Slide the record or CD out of its sleeve and watch it spin while the music plays
-* Follow Spotify: whatever's playing, on any device, opens by itself, matched to its exact release by barcode
+* Turn a CD's jewel case or a record's sleeve over in 3D, open the lid, and pull out the inner sleeve
+* Read the liner notes like a booklet, with zoom and fit-to-width for small print
+* Slide the disc out and watch it spin while the music plays
+* Follow Spotify: whatever's playing, on any device, opens by itself, with scans from the edition that has its liner notes
 * Find scans of every side of a release on MusicBrainz and the Cover Art Archive, or upload my own
+* No server, accounts or tracking: everything stays in the browser
 
-| Sleeve | Liner notes | Record |
+| Sleeve | Jewel case | Record |
 | :---: | :---: | :---: |
-| <img src="./screenshots/liner-notes-sleeve.png" alt="Liner Notes sleeve: the front cover tilting in 3D as it turns over" width="220"> | <img src="./screenshots/liner-notes-booklet.png" alt="Liner Notes booklet: a page of lyrics from the liner notes" width="220"> | <img src="./screenshots/liner-notes-record.png" alt="Liner Notes record: the vinyl out of its sleeve and spinning while Spotify plays" width="220"> |
+| <img src="./screenshots/liner-notes-sleeve.png" alt="Liner Notes: a vinyl sleeve in 3D, tilted to show its spine" width="220"> | <img src="./screenshots/liner-notes-case.png" alt="Liner Notes: a CD jewel case opened, with the booklet in the lid and the disc on the tray" width="220"> | <img src="./screenshots/liner-notes-record.png" alt="Liner Notes: the inner sleeve and record pulled out, the record spinning while Spotify plays" width="220"> |
 
-<img src="./screenshots/liner-notes-spread.png" alt="Liner Notes on a laptop: the booklet opened to a two-page spread of lyrics" width="700">
+<img src="./screenshots/liner-notes-desktop.png" alt="Liner Notes on a laptop: an open jewel case with the CD lifted off the tray" width="700">
 
 <sub>Screenshots show the built-in sample record, which has original artwork.</sub>
 

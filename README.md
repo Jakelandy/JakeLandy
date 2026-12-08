@@ -15,13 +15,13 @@ I build automations with n8n, GPT, SQL, and Claude, and I’m learning full-stac
 * Get ticket reminders before on-sales and a "Did you go?" the morning after
 * Collect milestone records in the Crate
 
-| Home | Map | Tonight's list |
+| Tonight | Past shows | Rate the night |
 | :---: | :---: | :---: |
-| <img src="./screenshots/apres-home.png" alt="Après Home: your next show and recommended shows near you" width="220"> | <img src="./screenshots/apres-map.png" alt="Après map: tonight's shows near you, each bubble leading with who's playing" width="220"> | <img src="./screenshots/apres-list.png" alt="Après list: every show tonight with distance and a star for your venues" width="220"> |
+| <img src="./screenshots/apres-tonight.png" alt="Après map: see who's going out tonight, with tonight's shows near you and a check-in prompt at the venue" width="220"> | <img src="./screenshots/apres-past-shows.png" alt="Après import: pick the venues you've been to and bring in every show you've seen" width="220"> | <img src="./screenshots/apres-rate.png" alt="Après diary entry: rate a show, add notes, photos and the setlist" width="220"> |
 
-| Friends | Profile | The Crate |
-| :---: | :---: | :---: |
-| <img src="./screenshots/apres-friends.png" alt="Après Friends: your plans and the shows your friends are going to" width="220"> | <img src="./screenshots/apres-profile.png" alt="Après profile: favourite shows, upcoming shows and your diary" width="220"> | <img src="./screenshots/apres-crate.png" alt="Après Crate: milestones pressed as collectible records" width="220"> |
+| Rewards | Privacy |
+| :---: | :---: |
+| <img src="./screenshots/apres-rewards.png" alt="Après profile: levels and rewards you earn for every night out" width="220"> | <img src="./screenshots/apres-privacy.png" alt="Après settings: choose who sees your shows, leaderboards and announcements" width="220"> |
 
 **Built with:** React Native, Expo (EAS builds and over-the-air updates), TypeScript, Express, PostgreSQL (Neon), Drizzle, React Query, Clerk, OpenAPI-generated clients, Render, and Cloudflare Workers.
 

@@ -13,7 +13,8 @@ I build automations with n8n, GPT, SQL, and Claude, and I’m learning full-stac
 * Check in at the venue, or automatically when you arrive at a show you said you're going to
 * Keep a diary of every show with ratings, notes, photos and setlists, and import past shows from Setlist.fm and Ticketmaster
 * Get ticket reminders before on-sales and a "Did you go?" the morning after
-* Collect milestone records in the Crate
+* Earn XP and level up for every night out, with a reward every five levels, and collect milestone records in the Crate
+* Choose who sees your past shows and plans, and whether you show up on leaderboards
 
 | Tonight | Past shows | Rate the night |
 | :---: | :---: | :---: |
